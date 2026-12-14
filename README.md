@@ -1,12 +1,3 @@
-# GitHub Profile Cards — `hshhs910`
-
-Copy-paste ready snippets for your GitHub Profile README (`hshhs910/hshhs910`) plus repository pinning metadata.
-
----
-
-## Mẫu 1 — Featured Showcase Card
-
-```markdown
 <table>
   <tr>
     <td width="48%">
@@ -39,32 +30,3 @@ Copy-paste ready snippets for your GitHub Profile README (`hshhs910/hshhs910`) p
     </td>
   </tr>
 </table>
-```
-
----
-
-## Mẫu 2 — Compact Project Row & Pin Guide
-
-Dạng gọn để ghép thẳng vào bảng danh sách dự án cùng các repo khác (như `ztik`) trên `hshhs910/hshhs910`:
-
-```markdown
-| Project | Stack | Summary | Links |
-| :--- | :--- | :--- | :--- |
-| [**silver-palace-loading**](https://github.com/hshhs910/silver-palace-loading) | `WebGL2` · `GLSL` · `4K` | Hybrid 4K live wallpaper with EN/VI UI, 5 color presets & Lively/Wallpaper Engine integration | [**Demo**](https://hshhs910.github.io/silver-palace-loading/) · [**v1.1.0**](https://github.com/hshhs910/silver-palace-loading/releases/latest) |
-```
-
-Hoặc dạng bullet inline ngắn:
-
-```markdown
-- [**Silver Palace — 4K Loading Scene**](https://github.com/hshhs910/silver-palace-loading) `WebGL2` `GLSL` `4K` — Hybrid 4K live wallpaper with real-time Lively & Wallpaper Engine controls, EN/VI UI, and 5 color presets ([Live Demo](https://hshhs910.github.io/silver-palace-loading/) · [Download `.zip`](https://github.com/hshhs910/silver-palace-loading/releases/latest/download/SilverPalace-Loading-4K.zip))
-```
-
-### Pin & Repository About Metadata (Copy-Paste)
-
-- **Repository Name:** `silver-palace-loading`
-- **About Description:**
-  `4K hybrid WebGL2 live wallpaper recreating the Silver Palace loading scene with real-time speed, color presets & Lively/Wallpaper Engine controls.`
-- **Website:**
-  `https://hshhs910.github.io/silver-palace-loading/`
-- **Topics (9 tags):**
-  `silver-palace`, `loading-screen`, `live-wallpaper`, `lively-wallpaper`, `wallpaper-engine`, `webgl2`, `glsl-shaders`, `4k-wallpaper`, `fan-art`
