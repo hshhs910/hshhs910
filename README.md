@@ -50,21 +50,26 @@ Building **WebGL2 live wallpapers**, shaders, and lightweight desktop tools for 
     <td width="54%" valign="middle">
       <h3>
         <a href="https://github.com/hshhs910/gargantua-ascii-black-hole">
-          Gargantua ASCII Black Hole
+          Gargantua — ASCII Black Hole
         </a>
       </h3>
       <p>
         Real-time WebGL2 Schwarzschild black hole rendered in <b>Flow ASCII</b>, <b>Braille</b>, and <b>Radar</b> — single-file, zero-dependency, 100% procedural shaders with interactive matter spaghettification.
       </p>
       <p>
-        <code>WebGL2</code> · <code>GLSL</code> · <code>Lively Wallpaper</code> · <code>Wallpaper Engine</code> · <code>MIT</code>
+        <img src="https://img.shields.io/badge/WebGL2-GLSL%20ES%203.00-B45309?style=flat-square&logo=webgl&logoColor=FDE68A&labelColor=44403C" alt="WebGL2 GLSL ES 3.00" />
+        <img src="https://img.shields.io/badge/Lively%20%2F%20WE-Ready-78350F?style=flat-square&labelColor=44403C" alt="Lively / Wallpaper Engine Ready" />
+        <img src="https://img.shields.io/badge/License-MIT-57534E?style=flat-square&labelColor=44403C" alt="MIT License" />
+        <img src="https://img.shields.io/badge/Release-v2.2.0-F5B951?style=flat-square&labelColor=44403C" alt="Release v2.2.0" />
       </p>
       <p>
-        <a href="https://hshhs910.github.io/gargantua-ascii-black-hole/"><b>▶ Live Demo</b></a>
-        &nbsp;·&nbsp;
-        <a href="https://github.com/hshhs910/gargantua-ascii-black-hole/releases/latest/download/Gargantua-ASCII-BlackHole.zip"><b>⬇ Download .zip</b></a>
-        &nbsp;·&nbsp;
-        <a href="https://github.com/hshhs910/gargantua-ascii-black-hole"><b>Source</b></a>
+        <a href="https://hshhs910.github.io/gargantua-ascii-black-hole/">
+          <img src="https://img.shields.io/badge/%E2%96%B6%20LIVE%20DEMO-OPEN%20PAGES-C2410C?style=for-the-badge&labelColor=44403C" alt="Live Demo" />
+        </a>
+        <br />
+        <a href="https://github.com/hshhs910/gargantua-ascii-black-hole/releases/latest/download/Gargantua-ASCII-BlackHole.zip">
+          <img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD%20.ZIP-LATEST-F5B951?style=for-the-badge&labelColor=44403C" alt="Download .zip" />
+        </a>
       </p>
     </td>
   </tr>
