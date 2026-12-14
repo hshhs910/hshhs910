@@ -4,7 +4,7 @@ Building **WebGL2 live wallpapers**, shaders, and lightweight desktop tools for 
 
 ---
 
-#### Featured Project
+#### Featured Projects
 
 <table>
   <tr>
