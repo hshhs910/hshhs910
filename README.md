@@ -30,3 +30,10 @@
     </td>
   </tr>
 </table>
+- **Repository Name:** `silver-palace-loading`
+- **About Description:**
+  `4K hybrid WebGL2 live wallpaper recreating the Silver Palace loading scene with real-time speed, color presets & Lively/Wallpaper Engine controls.`
+- **Website:**
+  `https://hshhs910.github.io/silver-palace-loading/`
+- **Topics (9 tags):**
+  `silver-palace`, `loading-screen`, `live-wallpaper`, `lively-wallpaper`, `wallpaper-engine`, `webgl2`, `glsl-shaders`, `4k-wallpaper`, `fan-art`
