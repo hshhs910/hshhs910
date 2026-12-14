@@ -30,6 +30,12 @@
     </td>
   </tr>
 
+<!-- Tạm ẩn đến khi có preview.gif
+  <tr>
+    ...toàn bộ hàng Gargantua...
+  </tr>
+-->
+
   <tr>
     <td width="48%">
       <a href="https://github.com/hshhs910/gargantua-ascii-black-hole">
