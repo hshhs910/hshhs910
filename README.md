@@ -37,4 +37,35 @@ Building **WebGL2 live wallpapers**, shaders, and lightweight desktop tools for 
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="46%" align="center" valign="middle">
+      <a href="https://github.com/hshhs910/gargantua-ascii-black-hole">
+        <img
+          src="https://raw.githubusercontent.com/hshhs910/gargantua-ascii-black-hole/main/docs/media/preview.gif"
+          alt="Gargantua ASCII Black Hole — Flow ASCII, Braille, and Radar WebGL2 Live Wallpaper"
+          width="100%"
+        />
+      </a>
+    </td>
+    <td width="54%" valign="middle">
+      <h3>
+        <a href="https://github.com/hshhs910/gargantua-ascii-black-hole">
+          Gargantua ASCII Black Hole
+        </a>
+      </h3>
+      <p>
+        Real-time WebGL2 Schwarzschild black hole rendered in <b>Flow ASCII</b>, <b>Braille</b>, and <b>Radar</b> — single-file, zero-dependency, 100% procedural shaders with interactive matter spaghettification.
+      </p>
+      <p>
+        <code>WebGL2</code> · <code>GLSL</code> · <code>Lively Wallpaper</code> · <code>Wallpaper Engine</code> · <code>MIT</code>
+      </p>
+      <p>
+        <a href="https://hshhs910.github.io/gargantua-ascii-black-hole/"><b>▶ Live Demo</b></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/hshhs910/gargantua-ascii-black-hole/releases/latest/download/Gargantua-ASCII-BlackHole.zip"><b>⬇ Download .zip</b></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/hshhs910/gargantua-ascii-black-hole"><b>Source</b></a>
+      </p>
+    </td>
+  </tr>
 </table>
